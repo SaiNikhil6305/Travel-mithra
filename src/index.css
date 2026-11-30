@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+/* Elderly-friendly large text mode */
+html.tm-large-text {
+  font-size: 112.5%;
+}
+
+/* High contrast focus indicators */
+*:focus-visible {
+  outline: 3px solid #004D99;
+  outline-offset: 2px;
+}
+
+html.dark *:focus-visible {
+  outline-color: #A9C7FF;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
